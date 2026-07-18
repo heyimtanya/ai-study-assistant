@@ -257,18 +257,4 @@ Each page component in `/components/pages/` can be customized independently whil
 - Safari (latest)
 - Mobile browsers (iOS Safari, Chrome Mobile)
 
-## License
 
-MIT
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## Support
-
-For issues or questions, please open an issue on the project repository.
-
----
-
-**Built with ❤️ using v0**
