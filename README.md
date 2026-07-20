@@ -4,7 +4,7 @@ A beautiful, modern study application built with Next.js, React, and Tailwind CS
 
 ## Features
 
-### Demo Link: https://ai-study-assistant-heyimtanyas-projects.vercel.app/
+### Demo Link: https://ai-study-assistant-eight-chi.vercel.app/
 
 ### 📚 Flashcards
 - Interactive flashcard system with flip animations
